@@ -98,6 +98,8 @@ https://authorservices.wiley.com/asset/Open-Access-Agreement-Sample-CC-BY.pdf
 
 “Owner, Wiley (where Wiley is not the Owner), and users have non-exclusive rights under the terms of the Creative Commons Attribution License. “Contribution” means the article submitted by the Contributor for publication in the Journal (including any embedded rich media) and all subsequent versions. The definition of Contribution does not extend to any supporting information submitted with or referred to in the Contribution (“Supporting Information”). To the extent that any Supporting Information is submitted to the Journal, the Owner is granted a perpetual, nonexclusive license to publish, republish, transmit, sell, distribute and otherwise use this Supporting Information in whole or in part in electronic and print editions of the Journal and in derivative works throughout the world, in all languages and in all media of expression now known or later developed, and to license or permit others to do so.”
 
+**I even send an email to Wiley's service desk and they sent me this passage. I'm not sure how to interpret it in terms of which data it refers to**
+
 #### Springer Open <a name="springopen"></a>
 
 https://www.springeropen.com/about/supplements
