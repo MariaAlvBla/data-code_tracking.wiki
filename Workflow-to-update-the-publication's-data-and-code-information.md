@@ -17,9 +17,9 @@ The date corresponds to that of the latest RIS document sent by Luise. She alway
 3.	Open in Excel:
 > For this step, we have to specify that the fields are separated by a comma. I personally do it by opening the CSV file with Libre Office, specifying the separation there (a window appears right when you open it), and then saving it as an excel file.
 
-4.	Open the excel file with the new entries and paste them into the file with the old entries.
+4.	Open the excel file with the new entries and paste them into the file with the old entries (_iDiv Publications with data and code information up to 21.11.2022 (full list with Zotero format).xlsx_).
 
-# 3. Erase duplicated values from the publication list
+# 3. Erase duplicated values from the publication list.
 
 When you add the new data to excel, usually there are some duplicated values because Louise sends the publication with an “overlap buffer” to avoid missing any publications. Also, when importing to or exporting from Zotero, sometimes duplicates are created. To find and erase these duplicates, follow the next procedure:
 
