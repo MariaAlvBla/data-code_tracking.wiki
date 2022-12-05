@@ -43,7 +43,7 @@ When you add the new data to excel, usually there are some duplicated values bec
 
 _You will know if you successfully erased all the duplicates if no more cells of the reference column are highlighted in red._
 
-## Add the data and code information to EndNote
+# 4. Add the data and code information to EndNote
 
 If you want to include the entries from the Excel back to EndNote, you have to modify the configuration of EndNote's fields and match the Excel columns to the order and spelling of EndNote's fields. This process is described in more detail in the file "iDiv Publications with data and code information for exporting to EndNote (21.11.2022 as date of the last publication included).xlsx".
 
