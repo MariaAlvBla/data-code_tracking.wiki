@@ -164,7 +164,7 @@ If you need to find license information of supplementary material on you own you
 
 Here I include screenshots on where to find license information of data in the most common repositories.
 
-#### Royal society publisher="royal"></a>
+#### Royal society publisher <a name="royal"></a>
 
 This is a special case. For finding the data you need to click on “Details”.
 
