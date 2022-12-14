@@ -224,6 +224,8 @@ http://www.proteomexchange.org/docs/guidelines_px.pdf
 
 “PRIDE follows the EMBL-EBI Terms of use”
 
+*Sometimes, they include the license alongside the dataset.
+
 _**NCBI**_
 
 https://www.ncbi.nlm.nih.gov/home/about/policies/
