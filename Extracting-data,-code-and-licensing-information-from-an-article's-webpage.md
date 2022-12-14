@@ -212,7 +212,7 @@ http://www.proteomexchange.org/docs/guidelines_px.pdf
 
 “All PX resources have decided to move towards a default Creative Commons CC0 license as a minimum level, making available global datasets without any restrictions.”
 
-_**EMBL-EBI, ENA, NCBI, METABOLIGHTS**_
+_**EMBL-EBI, ENA, NCBI, METABOLIGHTS, ArrayExpress**_
 
 https://www.ebi.ac.uk/ena/browser/about/policies
 
